@@ -1,6 +1,6 @@
 # homebrew-gdw — tap de Homebrew para GDW Mirror
 
-Cask que instala **GDW Mirror** (macOS) desde los binarios publicados en GitHub Releases.
+Cask que instala **GDW Mirror 2.0** (macOS Apple Silicon, macOS 14+) desde los binarios publicados en GitHub Releases.
 
 ```
 gdw-mirror-cask/            # este repo se publica como  josecruzchavez/homebrew-gdw
@@ -22,7 +22,7 @@ gh repo create josecruzchavez/homebrew-gdw --public \
 cd gdw-mirror-cask
 git init -b main
 git add .
-git commit -m "feat: cask de GDW Mirror 0.2.0"
+git commit -m "feat: cask de GDW Mirror 2.0.0"
 git remote add origin https://github.com/josecruzchavez/homebrew-gdw.git
 git push -u origin main
 ```
