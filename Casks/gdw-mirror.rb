@@ -1,6 +1,6 @@
 cask "gdw-mirror" do
-  version "2.0.0"
-  sha256 "ea235876f96b867f7abc84fdeac57f07c9c375eacbc7651d6a1643c2c2f3c716"
+  version "2.0.1"
+  sha256 "312191a21f57960b8892b85fd8531d86c1162504d189cce0722425ce7c29c36b"
 
   url "https://github.com/josecruzchavez/gdw-mirror/releases/download/v#{version}/GDW-Mirror-#{version}-arm64.zip"
 
